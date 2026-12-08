@@ -8,9 +8,12 @@ var SUJETS = [
   "Organiser et réussir le passage de relais"
 ];
 var UNE_JOURNEE = 24 * 60 * 60 * 1000;  // durée sans réafficher après la croix
+var ACTIF = false; // true = pop-up affiché, false = désactivé
+
 // ===========================================================
  
 (function () {
+  if (!ACTIF) return; 
   // Ne rien afficher si la personne s'est déjà inscrite
   // ou a fermé le pop-up il y a moins de 24 h, ou l'a déjà vu pendant cette visite
   try {
